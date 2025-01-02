@@ -36,5 +36,6 @@ yarn-error.*
 *.tsbuildinfo
 
 app-example
+config.bat
 .env
 !.env.sample
